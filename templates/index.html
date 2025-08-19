@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Real-Time Mask Detection</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-dark text-white text-center">
+    <div class="container mt-5">
+        <h1 class="mb-4">🧠 Real-Time Face Mask Detection</h1>
+        <div class="card bg-light shadow-lg mx-auto" style="max-width: 720px;">
+            <div class="card-body bg-dark">
+                <img src="{{ url_for('video_feed') }}" class="img-fluid rounded shadow" />
+                <p class="mt-3 text-info">Make sure your camera is enabled and working.</p>
+            </div>
+        </div>
+        <footer class="mt-4">
+            <p class="text-muted">Powered by Flask + OpenCV + TensorFlow + Bootstrap</p>
+        </footer>
+    </div>
+</body>
+</html>
